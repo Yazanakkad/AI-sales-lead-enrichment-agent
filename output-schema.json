@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "properties": {
+    "icp_fit_score": { "type": "integer", "minimum": 0, "maximum": 100 },
+    "qualification_tier": { "type": "string", "enum": ["Hot", "Warm", "Cold"] },
+    "hq_country": { "type": "string" },
+    "company_summary": { "type": "string" },
+    "recent_news": { "type": "string" },
+    "talking_points": { "type": "string" },
+    "outreach_subject": { "type": "string" },
+    "outreach_email": { "type": "string" },
+    "outreach_subject_ar": { "type": "string" },
+    "outreach_email_ar": { "type": "string" }
+  },
+  "required": [
+    "icp_fit_score",
+    "qualification_tier",
+    "hq_country",
+    "company_summary",
+    "recent_news",
+    "talking_points",
+    "outreach_subject",
+    "outreach_email",
+    "outreach_subject_ar",
+    "outreach_email_ar"
+  ],
+  "additionalProperties": false
+}

@@ -1,0 +1,6 @@
+company_name,website,contact_name,contact_role,contact_email,notes,status,icp_fit_score,qualification_tier,hq_country,company_summary,recent_news,talking_points,outreach_subject,outreach_email,outreach_subject_ar,outreach_email_ar,error_message
+Linear,https://linear.app,Test Contact A,VP of Operations,,Inbound demo request from the website,New,,,,,,,,,,,
+Supabase,https://supabase.com,Test Contact B,Head of Developer Relations,,Met at a developer conference,New,,,,,,,,,,,
+Foodics,https://www.foodics.com,Test Contact C,Head of Partnerships,,Signed up for a free trial,New,,,,,,,,,,,
+Salla,https://salla.com,Test Contact D,Director of Product,,Downloaded the integration whitepaper,New,,,,,,,,,,,
+Local Bakery Co,https://example.com,Test Contact E,Owner,,Random form submission,New,,,,,,,,,,,

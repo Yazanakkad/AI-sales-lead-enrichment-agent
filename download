@@ -1,0 +1,14 @@
+# Raw n8n exports (commit only the sanitised copy in workflow/)
+*.raw.json
+My workflow*.json
+
+# Secrets
+.env
+*.env
+credentials*.json
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+__pycache__/
